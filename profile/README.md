@@ -8,6 +8,7 @@ Open-source tools that connect AI to real data, and practical teaching on the da
 - **[DataRegent](https://github.com/AIRunsOnData/dataregent)**: governed, read-only data access for AI agents over MCP. `pip install dataregent` · [PyPI](https://pypi.org/project/dataregent/) · [Docs](https://airunsondata.com/products/dataregent/)
 - **[FlowRegent](https://github.com/AIRunsOnData/flowregent)**: the AI workflow engine that learns from every run. *In development.* · [Docs](https://airunsondata.com/products/flowregent/)
 - **[ReportRegent](https://github.com/AIRunsOnData/reportregent)**: automated reporting for your data warehouse, with CI/CD built in. *In development.* · [Docs](https://airunsondata.com/products/reportregent/)
+- **[TestRegent](https://github.com/AIRunsOnData/testregent)**: the testing suite that proves its own tests. *In development.* · [Docs](https://airunsondata.com/products/testregent/)
 
 ### Learn
 - 🧱 **Core concepts:** ETL vs ELT, idempotent pipelines, partitioning, data quality
