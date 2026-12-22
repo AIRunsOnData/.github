@@ -2,21 +2,23 @@
 
 **AI is only as good as the data under it.**
 
-This is the code home of the **AI Runs on Data** channel: data engineering explained simply, with real, runnable examples.
+Open-source tools that connect AI to real data, and practical teaching on the data engineering behind them.
 
-### What you'll find here
+### Products
+- **[DataRegent](https://github.com/AIRunsOnData/dataregent)**: governed, read-only data access for AI agents over MCP. `pip install dataregent` · [PyPI](https://pypi.org/project/dataregent/) · [Docs](https://airunsondata.com/products/dataregent/)
+
+### Learn
 - 🧱 **Core concepts:** ETL vs ELT, idempotent pipelines, partitioning, data quality
 - ⚙️ **Hands-on builds:** Python, PySpark, Airflow, SQL
 - 🎯 **Interview prep:** practical data engineering problems and patterns
 - 🤖 **Data in the AI era:** how pipelines power AI systems
 
-Every video comes with its code in this organisation, so you can run it yourself.
-
 ### Follow along
+[![Website](https://img.shields.io/badge/Web-airunsondata.com-13b8a6)](https://airunsondata.com)
 [![YouTube](https://img.shields.io/badge/YouTube-@AIRunsOnData-red?logo=youtube)](https://www.youtube.com/@AIRunsOnData)
 [![Instagram](https://img.shields.io/badge/Instagram-ai.runs.on.data-E4405F?logo=instagram)](https://www.instagram.com/ai.runs.on.data)
 [![X](https://img.shields.io/badge/X-@AIRunsOnData-black?logo=x)](https://x.com/AIRunsOnData)
 
-📬 Contact: airunsondata@gmail.com
+📬 Contact: hello@airunsondata.com
 
-*New video every week.*
+Built by [Rakesh Chaudhary](https://www.linkedin.com/in/rakeshchy/).
