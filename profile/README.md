@@ -7,7 +7,7 @@ Open-source tools that connect AI to real data, and practical teaching on the da
 ### Projects
 - **[DataRegent](https://github.com/AIRunsOnData/dataregent)**: governed, read-only data access for AI agents over MCP. `pip install dataregent` · [PyPI](https://pypi.org/project/dataregent/) · [Docs](https://airunsondata.com/projects/dataregent/)
 - **[FlowRegent](https://github.com/AIRunsOnData/flowregent)**: the AI workflow engine that learns from every run. *In development.* · [Docs](https://airunsondata.com/projects/flowregent/)
-- **[TeamRegent](https://github.com/AIRunsOnData/teamregent)**: one open space for all your Claude Code agents. *In development.* · [Docs](https://airunsondata.com/projects/teamregent/)
+- **[TeamRegent](https://github.com/AIRunsOnData/teamregent)**: the workspace for your Claude Code agents. *In development.* · [Docs](https://airunsondata.com/projects/teamregent/)
 - **[ReportRegent](https://github.com/AIRunsOnData/reportregent)**: automated reporting for your data warehouse, with CI/CD built in. *In development.* · [Docs](https://airunsondata.com/projects/reportregent/)
 - **[TestRegent](https://github.com/AIRunsOnData/testregent)**: the testing suite that proves its own tests. *In development.* · [Docs](https://airunsondata.com/projects/testregent/)
 
